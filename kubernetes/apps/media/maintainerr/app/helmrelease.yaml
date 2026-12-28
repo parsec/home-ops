@@ -23,7 +23,7 @@ spec:
           app:
             image:
               repository: ghcr.io/maintainerr/maintainerr
-              tag: 3.11.1@sha256:11fa7153bb4100b92f0b14509dbbd8921097fc6afd0ed7a5babf41a76c78bad4
+              tag: 3.36.0@sha256:ed961c3beeaffe85a5863f18deee58a73ab9877041f6724770aca10efe054b56
             probes:
               liveness:
                 enabled: true
